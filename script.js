@@ -26,7 +26,7 @@ const CONFIG = {
   BUSINESS_ADDRESS: "GF-2, Bernardo complex, shop no, 10/272, opposite Govt Higher Secondary, Massorde, Valpoy, Goa 403506",
 
   // Paste the 'src' URL from Google Maps -> Share -> Embed a map
-  GOOGLE_MAPS_EMBED_URL: "ADD_YOUR_GOOGLE_MAPS_EMBED_URL_HERE"
+  GOOGLE_MAPS_EMBED_URL: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3844.0972706000157!2d74.1353841756524!3d15.532915385071767!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbfa1e87b512aff%3A0x6e4f3be21cfaf569!2sPhadke%20Consultancy!5e0!3m2!1sen!2sin!4v1796887621791!5m2!1sen!2sin"
 };
 
 // Default general WhatsApp enquiry message
